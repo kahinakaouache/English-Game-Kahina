@@ -1,0 +1,175 @@
+h1,
+h2,
+h3,
+h4,
+p,
+.s,
+.s-bold,
+.xs,
+.xs-bold,
+.link,
+.link-bold,
+.xs-link {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 57.6px;
+
+    @media screen and (min-width: $width-menu-xl) {
+        font-size: 64px;
+        line-height: 76.8px;
+    }
+}
+
+h2 {
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 48px;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38.4px;
+}
+
+h4 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 28.8px;
+}
+
+p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+.bolder {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 28.8px;
+
+    @media screen and (min-width: $width-menu-xl) {
+        font-size: 32px;
+        line-height: 38.4px;
+    }
+}
+
+.s {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22.4px;
+}
+
+.s-bold {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 22.4px;
+}
+
+.xs {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16.8px;
+}
+
+.xs-bold {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 16.8px;
+}
+
+.link {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22.4px;
+    text-decoration: underline;
+}
+
+.link-bold {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 22.4px;
+    text-decoration: underline;
+}
+
+.xs-link {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16.8px;
+    text-decoration: underline;
+}
+
+$primary100: #cffefb;
+$primary200: #a5fcf8;
+$primary300: #68f8f3;
+$primary400: #23edea;
+$primary500: #07d3d3;
+$primary600: #09aab1;
+$primary700: #0f878f;
+$primary800: #166f78;
+$primary900: #165963;
+$primary950: #083c44;
+
+$secondary100: #fff3c6;
+$secondary200: #ffe588;
+$secondary300: #ffd34a;
+$secondary400: #ffbd1d;
+$secondary500: #f99c07;
+$secondary600: #dd7402;
+$secondary700: #b75106;
+$secondary800: #943d0c;
+$secondary900: #7a330d;
+$secondary950: #461902;
+
+$neutral0: #ffffff;
+$neutral100: #f5f5f5;
+$neutral150: #ededed;
+$neutral200: #e6e6e6;
+$neutral300: #d6d6d6;
+$neutral400: #a5a5a5;
+$neutral500: #767676;
+$neutral600: #575757;
+$neutral700: #434343;
+$neutral800: #292929;
+$neutral900: #1a1a1a;
+$neutral950: #101010;
+
+$other_warning: #ff8a22;
+$other_warning-hover: #ff7800;
+$other_blue-mds-logo: #43bccb;
+$other_blue-mds-logo-icon: #65c8d5;
+
+@mixin h2-typo {
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 48px;
+}
+
+@mixin p-typo {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+@mixin h1-typo {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 57.6px;
+
+    @media screen and (min-width: $width-menu-xl) {
+        font-size: 64px;
+        line-height: 76.8px;
+    }
+}

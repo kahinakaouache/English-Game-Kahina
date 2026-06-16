@@ -1,0 +1,374 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+h1,
+h2,
+h3,
+h4,
+p,
+.s,
+.s-bold,
+.xs,
+.xs-bold,
+.link,
+.link-bold,
+.xs-link {
+  font-family: "Inter", sans-serif;
+  letter-spacing: -0.02em;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 57.6px;
+}
+@media screen and (min-width: 1280px) {
+  h1 {
+    font-size: 64px;
+    line-height: 76.8px;
+  }
+}
+
+h2 {
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 48px;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 38.4px;
+}
+
+h4 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28.8px;
+}
+
+p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.bolder {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 28.8px;
+}
+@media screen and (min-width: 1280px) {
+  .bolder {
+    font-size: 32px;
+    line-height: 38.4px;
+  }
+}
+
+.s {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22.4px;
+}
+
+.s-bold {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 22.4px;
+}
+
+.xs {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16.8px;
+}
+
+.xs-bold {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 16.8px;
+}
+
+.link {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22.4px;
+  text-decoration: underline;
+}
+
+.link-bold {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 22.4px;
+  text-decoration: underline;
+}
+
+.xs-link {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16.8px;
+  text-decoration: underline;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  color: #083c44;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: #166f78;
+  color: #cffefb;
+  border-bottom: 4px solid #09aab1;
+}
+
+.logo {
+  height: 50px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cloche {
+  height: 28px;
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: #f5f5f5;
+  width: 42px;
+  height: 42px;
+}
+
+section {
+  padding: 64px 24px;
+  border-radius: 20px;
+}
+
+section + section {
+  margin-top: -54px;
+  z-index: 2;
+}
+
+.bonjour-section {
+  background: #083c44;
+  color: #cffefb;
+}
+
+.bonjour-section .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.bonjour-section .welcome-text {
+  text-align: center;
+}
+
+.bonjour-section .welcome-text h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 57.6px;
+}
+@media screen and (min-width: 1280px) {
+  .bonjour-section .welcome-text h1 {
+    font-size: 64px;
+    line-height: 76.8px;
+  }
+}
+
+.bonjour-section .welcome-text p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.mobile-video {
+  display: block;
+  width: 100%;
+  height: 200px;
+  margin-bottom: 24px;
+  border: 10px solid #cffefb;
+  border-radius: 20px;
+}
+
+.desktop-video {
+  display: none;
+  width: 100%;
+  height: 300px;
+  border: 10px solid #cffefb;
+  border-radius: 20px;
+}
+
+.mission-section {
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.mission-section h2 {
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 48px;
+  color: #166f78;
+  margin: 40px;
+}
+
+.mission-section p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #166f78;
+}
+
+.mission-section a {
+  align-self: center;
+  padding: 16px 8px;
+  width: 200px;
+  background-color: #ffbd1d;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 16px;
+  color: #083c44;
+  font-weight: 600;
+  margin-bottom: 24px;
+  transition: 0.3s;
+}
+
+.mission-section a:hover {
+  background-color: #ffd34a;
+}
+
+.defi-section {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  gap: 2rem;
+  background-color: #65c8d5;
+  color: #f5f5f5;
+  border-radius: 20px 20px 0 0;
+  z-index: 3;
+}
+
+.defi-section h2 {
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 48px;
+  margin: 40px;
+  text-align: center;
+}
+
+.defi-card {
+  margin: 24px 0;
+  flex: 1;
+}
+
+.defi-card h5 {
+  font-weight: 600;
+  font-size: 24px;
+  margin-top: 24px;
+}
+
+.defi-card p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  margin-top: 24px;
+}
+
+.img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+}
+
+.img-container img {
+  width: 200px;
+  margin: 16px;
+}
+
+#img1,
+#img3 {
+  border-radius: 0 25px 25px 0;
+  margin: 0 0 0 -24px;
+}
+
+#img2 {
+  border-radius: 25px 0 0 25px;
+  margin: 0 -24px 0 0;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  background: #165963;
+  color: #cffefb;
+  padding: 16px;
+  border-radius: 20px 20px 0 0;
+  position: relative;
+  z-index: 10;
+  margin-top: -48px;
+}
+
+@media (min-width: 576px) {
+  .defi-section .bottom-container {
+    display: flex;
+    gap: 24px;
+    text-align: start;
+  }
+  #img1,
+  #img2,
+  #img3 {
+    width: 100%;
+    margin: 0;
+    border-radius: 25px;
+  }
+}
+@media (min-width: 768px) {
+  .mobile-video {
+    display: none;
+  }
+  .desktop-video {
+    display: block;
+  }
+  .bonjour-section .container {
+    flex-direction: row;
+    padding: 40px 60px;
+    gap: 60px;
+  }
+  .bonjour-section .welcome-text {
+    flex: 1;
+    text-align: left;
+    max-width: 30%;
+  }
+  .bonjour-section .welcome-text h1 {
+    font-size: 16px;
+  }
+  .video-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  .desktop-video {
+    max-width: 70%;
+  }
+}/*# sourceMappingURL=style.css.map */
